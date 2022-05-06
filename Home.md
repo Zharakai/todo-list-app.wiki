@@ -1,3 +1,10 @@
 Welcome to the todo-list-app wiki!
 
-Test
+<ins>Create</ins>
+
+<ins>Update</ins>
+
+<ins>Select</ins>
+
+<ins>Delete</ins>
+
