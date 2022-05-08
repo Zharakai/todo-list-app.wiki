@@ -1,27 +1,51 @@
 Welcome to the todo-list-app wiki!
 
-<ins>Add a todo</ins>
+<ins>Ajouter une tâche</ins>
 
+Pour ajouter une tâche :
+    • Cliquer dans le champ "What needs to be done?"
+    • Ecire la tâche à ajouter
+    • Appuyer sur la touche entrée du clavier ou cliquer en dehors du champ
+    
 ![Alt Text](./GIF/add_todo.gif)
 
-<ins>Modify a todo</ins>
+<ins>Modifier une tâche</ins>
+
+Pour modifier une tâche :
+    • Double-cliquer sur une des tâche déjà ajoutée
+    • Ecire la modification dans le champ d'édition
+    • Appuyer sur la touche entrée du clavier ou cliquer en dehors du champ
+
+Si on supprime tous les caractères du champ, la tâche sera supprimée.
 
 ![Alt Text](./GIF/modify_todo.gif)
 
-<ins>Select todo or todos</ins>
+<ins>Selectionner une ou plusieurs tâche</ins>
 
 ![Alt Text](./GIF/select_todos.gif)
 
-<ins>Delete todo</ins>
+<ins>Supprimer une tâche</ins>
+
+Pour supprimer une tâche :
+    • Au survol de la souris sur une des tâche déjà ajoutée, une croix apparaît
+    • Cliquer sur la croix
+    • La tâche est définitivement supprimée
 
 ![Alt Text](./GIF/delete_todo.gif)
 
-<ins>Clear todos</ins>
+<ins>Supprimer toutes les tâches complétées</ins>
+
+Toutes les tâches avec le statut "Completed" peuvent être supprimées en une seule opération avec le bouton "Clear completed"
 
 ![Alt Text](./GIF/clear_completed_todos.gif)
 
 ![Alt Text](./GIF/clear_todos.gif)
 
-<ins>Filter</ins>
+<ins>Filtrer les tâches</ins>
+
+Pour filtrer les tâches, on a accès à trois boutons :
+    • "All" : Affiche toutes les tâches quelque soit leur état
+    • "Active" : Affiche les tâches qui n'ont pas été marquées comme terminées
+    • "Completed" : Affiche les tâches qui ont été marquées comme terminées
 
 ![Alt Text](./GIF/filters_todos.gif)
