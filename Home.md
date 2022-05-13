@@ -39,8 +39,6 @@ Toutes les tâches avec le statut "Completed" peuvent être supprimées en une s
 
 ![Alt Text](./GIF/clear_completed_todos.gif)
 
-![Alt Text](./GIF/clear_todos.gif)
-
 <ins>Filtrer les tâches</ins>
 
 Pour filtrer les tâches, on a accès à trois boutons :
